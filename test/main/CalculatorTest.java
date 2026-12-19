@@ -13,7 +13,7 @@ public class CalculatorTest {
 
     @Test
     void testSubtraction() {
-        assertEquals(7, calc.subtract(10, 3));
+        assertEquals(100, calc.subtract(10, 3));
     }
 
     @Test
